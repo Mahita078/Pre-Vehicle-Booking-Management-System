@@ -1,0 +1,1 @@
+<?php require_once '../includes/db.php';unset($_SESSION['admin']);header('Location: login.php');exit;?>
